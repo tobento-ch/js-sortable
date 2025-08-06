@@ -1,0 +1,19 @@
+{
+    "name": "tobento/js-sortable",
+    "type": "library",
+    "description": "A simple and lightweight JavaScript library for reorderable drag-and-drop lists or items.",
+    "keywords": [
+        "tobento",
+        "drag-and-drop",
+        "sortable"
+    ],
+    "homepage": "https://www.tobento.ch",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Tobias Strub",
+            "email": "info@tobento.ch",
+            "homepage": "https://www.tobento.ch"
+        }
+    ]
+}
